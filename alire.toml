@@ -1,0 +1,12 @@
+name = "lab2_ada"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Igor"]
+maintainers = ["Igor <igorbiatlon16@gmail.com>"]
+maintainers-logins = ["1Igor6"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["lab2_ada"]
